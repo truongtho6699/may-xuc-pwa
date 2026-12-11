@@ -1,0 +1,4822 @@
+{
+  "columns": [
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "phone",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "password_hash",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "role_code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'USER'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_accounts",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "account_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "token_hash",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "app_sessions",
+      "column_name": "last_seen_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "asset_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "default_meter_unit",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "description",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "udt_name": "int4",
+      "is_nullable": "NO",
+      "column_default": "0",
+      "numeric_precision": 32,
+      "numeric_scale": 0
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "asset_categories",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "asset_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'OTHER'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "plate_number",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "brand",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "model",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "year_of_manufacture",
+      "data_type": "integer",
+      "udt_name": "int4",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 32,
+      "numeric_scale": 0
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "fuel_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "current_meter",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "meter_unit",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'ACTIVE'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "metadata",
+      "data_type": "jsonb",
+      "udt_name": "jsonb",
+      "is_nullable": "NO",
+      "column_default": "'{}'::jsonb",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "assets",
+      "column_name": "category_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "module_code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "entity_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "entity_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "storage_bucket",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": "'nghi-son-files'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "storage_path",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "file_name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "mime_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "file_size",
+      "data_type": "bigint",
+      "udt_name": "int8",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 64,
+      "numeric_scale": 0
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "captured_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "uploaded_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "storage_provider",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'SUPABASE'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "drive_file_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "drive_url",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "drive_folder_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "upload_status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'UPLOADED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "client_file_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attachments",
+      "column_name": "checksum",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "event_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "event_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "accuracy_m",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "device_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'RECORDED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "approver_profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "approved_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "attendance_logs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "asset_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "operation_session_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "operator_profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "fueled_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "quantity_liters",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": 12,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "meter_value",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "supplier",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "unit_price",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "total_amount",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 16,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "created_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "client_transaction_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "latitude",
+      "data_type": "double precision",
+      "udt_name": "float8",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 53,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "longitude",
+      "data_type": "double precision",
+      "udt_name": "float8",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 53,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "fuel_logs",
+      "column_name": "gps_status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'UNKNOWN'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "asset_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "reported_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "reported_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "maintenance_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'REPAIR'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "description",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "quotation_amount",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 16,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "actual_amount",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 16,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "vendor",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "started_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "completed_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'REPORTED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "approver_profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "approved_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "severity",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "metadata",
+      "data_type": "jsonb",
+      "udt_name": "jsonb",
+      "is_nullable": "NO",
+      "column_default": "'{}'::jsonb",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "maintenance_logs",
+      "column_name": "client_transaction_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "membership_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "module_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "can_view",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "can_create",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "false",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "can_update",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "false",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "can_approve",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "false",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "can_admin",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "false",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "module_access",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "description",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "modules",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "current_asset_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "current_route_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "current_trip_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "current_work_type_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "current_shift_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operating_context",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "asset_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "operator_profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "work_date",
+      "data_type": "date",
+      "udt_name": "date",
+      "is_nullable": "NO",
+      "column_default": "CURRENT_DATE",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "started_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "ended_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "start_meter",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "end_meter",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "working_hours",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "work_content",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "location_note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "start_latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "start_longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "end_latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "end_longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'OPEN'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "notes",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "created_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "work_type_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "operation_sessions",
+      "column_name": "client_transaction_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "role_code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'USER'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organization_memberships",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "organizations",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "auth_user_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "employee_code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "full_name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "phone",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "email",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "job_title",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "profiles",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "origin",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "destination",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "distance_km",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "default_cargo_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "routes",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "token_hash",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sheet_sync_tokens",
+      "column_name": "last_used_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "address",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 10,
+      "numeric_scale": 7
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "radius_m",
+      "data_type": "integer",
+      "udt_name": "int4",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 32,
+      "numeric_scale": 0
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sites",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "device_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "module_code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "entity_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "entity_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "client_event_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "action",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "client_created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "server_received_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "sync_status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'RECEIVED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "payload_hash",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "sync_events",
+      "column_name": "error_message",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "vehicle_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "driver_profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "trip_date",
+      "data_type": "date",
+      "udt_name": "date",
+      "is_nullable": "NO",
+      "column_default": "CURRENT_DATE",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "started_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "ended_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "origin",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "destination",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "cargo_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "quantity",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 3
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "quantity_unit",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "distance_km",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 12,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "odometer_start",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "odometer_end",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 2
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'PLANNED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "created_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "route_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "transport_trips",
+      "column_name": "client_transaction_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "trip_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "profile_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "event_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "event_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "latitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "longitude",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "client_transaction_id",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "trip_events",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "site_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "vehicle_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "plate_number",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "cargo_type",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "customer_name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "weighed_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "tare_weight",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 3
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "gross_weight",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 3
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "net_weight",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 14,
+      "numeric_scale": 3
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "ticket_no",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "recognition_source",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "confidence",
+      "data_type": "numeric",
+      "udt_name": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": 6,
+      "numeric_scale": 5
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "status",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": "'RECORDED'::text",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "verified_by",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "note",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "weighbridge_logs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "udt_name": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "code",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "name",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "description",
+      "data_type": "text",
+      "udt_name": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "udt_name": "bool",
+      "is_nullable": "NO",
+      "column_default": "true",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "udt_name": "int4",
+      "is_nullable": "NO",
+      "column_default": "0",
+      "numeric_precision": 32,
+      "numeric_scale": 0
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "work_types",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "udt_name": "timestamptz",
+      "is_nullable": "NO",
+      "column_default": "now()",
+      "numeric_precision": null,
+      "numeric_scale": null
+    }
+  ],
+  "constraints": [
+    {
+      "name": "organizations_pkey",
+      "type": "p",
+      "table": "organizations",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "organizations_code_key",
+      "type": "u",
+      "table": "organizations",
+      "definition": "UNIQUE (code)"
+    },
+    {
+      "name": "modules_pkey",
+      "type": "p",
+      "table": "modules",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "modules_code_key",
+      "type": "u",
+      "table": "modules",
+      "definition": "UNIQUE (code)"
+    },
+    {
+      "name": "sites_pkey",
+      "type": "p",
+      "table": "sites",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "sites_organization_id_code_key",
+      "type": "u",
+      "table": "sites",
+      "definition": "UNIQUE (organization_id, code)"
+    },
+    {
+      "name": "sites_organization_id_fkey",
+      "type": "f",
+      "table": "sites",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "profiles_pkey",
+      "type": "p",
+      "table": "profiles",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "profiles_auth_user_id_key",
+      "type": "u",
+      "table": "profiles",
+      "definition": "UNIQUE (auth_user_id)"
+    },
+    {
+      "name": "profiles_auth_user_id_fkey",
+      "type": "f",
+      "table": "profiles",
+      "definition": "FOREIGN KEY (auth_user_id) REFERENCES auth.users(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "organization_memberships_role_code_check",
+      "type": "c",
+      "table": "organization_memberships",
+      "definition": "CHECK ((role_code = ANY (ARRAY['OWNER'::text, 'ADMIN'::text, 'MANAGER'::text, 'OPERATOR'::text, 'DRIVER'::text, 'USER'::text, 'VIEWER'::text])))"
+    },
+    {
+      "name": "organization_memberships_pkey",
+      "type": "p",
+      "table": "organization_memberships",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "organization_memberships_organization_id_profile_id_key",
+      "type": "u",
+      "table": "organization_memberships",
+      "definition": "UNIQUE (organization_id, profile_id)"
+    },
+    {
+      "name": "organization_memberships_organization_id_fkey",
+      "type": "f",
+      "table": "organization_memberships",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "organization_memberships_profile_id_fkey",
+      "type": "f",
+      "table": "organization_memberships",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "module_access_pkey",
+      "type": "p",
+      "table": "module_access",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "module_access_membership_id_module_id_key",
+      "type": "u",
+      "table": "module_access",
+      "definition": "UNIQUE (membership_id, module_id)"
+    },
+    {
+      "name": "module_access_membership_id_fkey",
+      "type": "f",
+      "table": "module_access",
+      "definition": "FOREIGN KEY (membership_id) REFERENCES organization_memberships(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "module_access_module_id_fkey",
+      "type": "f",
+      "table": "module_access",
+      "definition": "FOREIGN KEY (module_id) REFERENCES modules(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "assets_asset_type_check",
+      "type": "c",
+      "table": "assets",
+      "definition": "CHECK ((asset_type = ANY (ARRAY['MACHINE'::text, 'TRUCK'::text, 'CAR'::text, 'EQUIPMENT'::text, 'OTHER'::text])))"
+    },
+    {
+      "name": "assets_meter_unit_check",
+      "type": "c",
+      "table": "assets",
+      "definition": "CHECK (((meter_unit IS NULL) OR (meter_unit = ANY (ARRAY['HOUR'::text, 'KM'::text]))))"
+    },
+    {
+      "name": "assets_status_check",
+      "type": "c",
+      "table": "assets",
+      "definition": "CHECK ((status = ANY (ARRAY['ACTIVE'::text, 'MAINTENANCE'::text, 'INACTIVE'::text, 'DISPOSED'::text])))"
+    },
+    {
+      "name": "assets_pkey",
+      "type": "p",
+      "table": "assets",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "assets_organization_id_code_key",
+      "type": "u",
+      "table": "assets",
+      "definition": "UNIQUE (organization_id, code)"
+    },
+    {
+      "name": "assets_organization_id_fkey",
+      "type": "f",
+      "table": "assets",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "assets_site_id_fkey",
+      "type": "f",
+      "table": "assets",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "operation_sessions_status_check",
+      "type": "c",
+      "table": "operation_sessions",
+      "definition": "CHECK ((status = ANY (ARRAY['OPEN'::text, 'COMPLETED'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "name": "operation_sessions_check",
+      "type": "c",
+      "table": "operation_sessions",
+      "definition": "CHECK (((ended_at IS NULL) OR (ended_at >= started_at)))"
+    },
+    {
+      "name": "operation_sessions_check1",
+      "type": "c",
+      "table": "operation_sessions",
+      "definition": "CHECK (((end_meter IS NULL) OR (start_meter IS NULL) OR (end_meter >= start_meter)))"
+    },
+    {
+      "name": "operation_sessions_pkey",
+      "type": "p",
+      "table": "operation_sessions",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "operation_sessions_organization_id_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "operation_sessions_site_id_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "operation_sessions_asset_id_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "operation_sessions_operator_profile_id_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (operator_profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "operation_sessions_created_by_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "fuel_logs_quantity_liters_check",
+      "type": "c",
+      "table": "fuel_logs",
+      "definition": "CHECK ((quantity_liters > (0)::numeric))"
+    },
+    {
+      "name": "fuel_logs_pkey",
+      "type": "p",
+      "table": "fuel_logs",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "fuel_logs_organization_id_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "fuel_logs_site_id_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "fuel_logs_asset_id_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "fuel_logs_operation_session_id_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (operation_session_id) REFERENCES operation_sessions(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "fuel_logs_operator_profile_id_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (operator_profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "fuel_logs_created_by_fkey",
+      "type": "f",
+      "table": "fuel_logs",
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "maintenance_logs_maintenance_type_check",
+      "type": "c",
+      "table": "maintenance_logs",
+      "definition": "CHECK ((maintenance_type = ANY (ARRAY['INCIDENT'::text, 'REPAIR'::text, 'MAINTENANCE'::text, 'GREASING'::text, 'INSPECTION'::text])))"
+    },
+    {
+      "name": "maintenance_logs_status_check",
+      "type": "c",
+      "table": "maintenance_logs",
+      "definition": "CHECK ((status = ANY (ARRAY['REPORTED'::text, 'APPROVED'::text, 'IN_PROGRESS'::text, 'COMPLETED'::text, 'REJECTED'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "name": "maintenance_logs_pkey",
+      "type": "p",
+      "table": "maintenance_logs",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "maintenance_logs_organization_id_fkey",
+      "type": "f",
+      "table": "maintenance_logs",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "maintenance_logs_site_id_fkey",
+      "type": "f",
+      "table": "maintenance_logs",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "maintenance_logs_asset_id_fkey",
+      "type": "f",
+      "table": "maintenance_logs",
+      "definition": "FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "maintenance_logs_reported_by_fkey",
+      "type": "f",
+      "table": "maintenance_logs",
+      "definition": "FOREIGN KEY (reported_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "maintenance_logs_approver_profile_id_fkey",
+      "type": "f",
+      "table": "maintenance_logs",
+      "definition": "FOREIGN KEY (approver_profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "transport_trips_status_check",
+      "type": "c",
+      "table": "transport_trips",
+      "definition": "CHECK ((status = ANY (ARRAY['PLANNED'::text, 'IN_PROGRESS'::text, 'COMPLETED'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "name": "transport_trips_pkey",
+      "type": "p",
+      "table": "transport_trips",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "transport_trips_organization_id_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "transport_trips_site_id_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "transport_trips_vehicle_id_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (vehicle_id) REFERENCES assets(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "transport_trips_driver_profile_id_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (driver_profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "transport_trips_created_by_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "attendance_logs_event_type_check",
+      "type": "c",
+      "table": "attendance_logs",
+      "definition": "CHECK ((event_type = ANY (ARRAY['CHECK_IN'::text, 'CHECK_OUT'::text, 'EXPLANATION'::text])))"
+    },
+    {
+      "name": "attendance_logs_status_check",
+      "type": "c",
+      "table": "attendance_logs",
+      "definition": "CHECK ((status = ANY (ARRAY['RECORDED'::text, 'PENDING'::text, 'APPROVED'::text, 'REJECTED'::text])))"
+    },
+    {
+      "name": "attendance_logs_pkey",
+      "type": "p",
+      "table": "attendance_logs",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "attendance_logs_organization_id_fkey",
+      "type": "f",
+      "table": "attendance_logs",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "attendance_logs_site_id_fkey",
+      "type": "f",
+      "table": "attendance_logs",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "attendance_logs_profile_id_fkey",
+      "type": "f",
+      "table": "attendance_logs",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "attendance_logs_approver_profile_id_fkey",
+      "type": "f",
+      "table": "attendance_logs",
+      "definition": "FOREIGN KEY (approver_profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "weighbridge_logs_status_check",
+      "type": "c",
+      "table": "weighbridge_logs",
+      "definition": "CHECK ((status = ANY (ARRAY['RECORDED'::text, 'VERIFIED'::text, 'ERROR'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "name": "weighbridge_logs_pkey",
+      "type": "p",
+      "table": "weighbridge_logs",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "weighbridge_logs_organization_id_fkey",
+      "type": "f",
+      "table": "weighbridge_logs",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "weighbridge_logs_site_id_fkey",
+      "type": "f",
+      "table": "weighbridge_logs",
+      "definition": "FOREIGN KEY (site_id) REFERENCES sites(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "weighbridge_logs_vehicle_id_fkey",
+      "type": "f",
+      "table": "weighbridge_logs",
+      "definition": "FOREIGN KEY (vehicle_id) REFERENCES assets(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "weighbridge_logs_verified_by_fkey",
+      "type": "f",
+      "table": "weighbridge_logs",
+      "definition": "FOREIGN KEY (verified_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "attachments_pkey",
+      "type": "p",
+      "table": "attachments",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "attachments_organization_id_fkey",
+      "type": "f",
+      "table": "attachments",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "attachments_uploaded_by_fkey",
+      "type": "f",
+      "table": "attachments",
+      "definition": "FOREIGN KEY (uploaded_by) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "sync_events_action_check",
+      "type": "c",
+      "table": "sync_events",
+      "definition": "CHECK ((action = ANY (ARRAY['CREATE'::text, 'UPDATE'::text, 'DELETE'::text, 'UPLOAD'::text])))"
+    },
+    {
+      "name": "sync_events_sync_status_check",
+      "type": "c",
+      "table": "sync_events",
+      "definition": "CHECK ((sync_status = ANY (ARRAY['RECEIVED'::text, 'PROCESSED'::text, 'CONFLICT'::text, 'ERROR'::text])))"
+    },
+    {
+      "name": "sync_events_pkey",
+      "type": "p",
+      "table": "sync_events",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "sync_events_device_id_client_event_id_key",
+      "type": "u",
+      "table": "sync_events",
+      "definition": "UNIQUE (device_id, client_event_id)"
+    },
+    {
+      "name": "sync_events_organization_id_fkey",
+      "type": "f",
+      "table": "sync_events",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "sync_events_profile_id_fkey",
+      "type": "f",
+      "table": "sync_events",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "app_accounts_role_code_check",
+      "type": "c",
+      "table": "app_accounts",
+      "definition": "CHECK ((role_code = ANY (ARRAY['OWNER'::text, 'ADMIN'::text, 'MANAGER'::text, 'OPERATOR'::text, 'DRIVER'::text, 'USER'::text, 'VIEWER'::text])))"
+    },
+    {
+      "name": "app_accounts_pkey",
+      "type": "p",
+      "table": "app_accounts",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "app_accounts_profile_id_key",
+      "type": "u",
+      "table": "app_accounts",
+      "definition": "UNIQUE (profile_id)"
+    },
+    {
+      "name": "app_accounts_phone_key",
+      "type": "u",
+      "table": "app_accounts",
+      "definition": "UNIQUE (phone)"
+    },
+    {
+      "name": "app_accounts_organization_id_fkey",
+      "type": "f",
+      "table": "app_accounts",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "app_accounts_profile_id_fkey",
+      "type": "f",
+      "table": "app_accounts",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "app_sessions_pkey",
+      "type": "p",
+      "table": "app_sessions",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "app_sessions_token_hash_key",
+      "type": "u",
+      "table": "app_sessions",
+      "definition": "UNIQUE (token_hash)"
+    },
+    {
+      "name": "app_sessions_account_id_fkey",
+      "type": "f",
+      "table": "app_sessions",
+      "definition": "FOREIGN KEY (account_id) REFERENCES app_accounts(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "attachments_storage_provider_check",
+      "type": "c",
+      "table": "attachments",
+      "definition": "CHECK ((storage_provider = ANY (ARRAY['SUPABASE'::text, 'GOOGLE_DRIVE'::text])))"
+    },
+    {
+      "name": "attachments_upload_status_check",
+      "type": "c",
+      "table": "attachments",
+      "definition": "CHECK ((upload_status = ANY (ARRAY['PENDING'::text, 'UPLOADING'::text, 'UPLOADED'::text, 'ERROR'::text])))"
+    },
+    {
+      "name": "asset_categories_asset_type_check",
+      "type": "c",
+      "table": "asset_categories",
+      "definition": "CHECK ((asset_type = ANY (ARRAY['MACHINE'::text, 'TRUCK'::text, 'CAR'::text, 'EQUIPMENT'::text, 'OTHER'::text])))"
+    },
+    {
+      "name": "asset_categories_default_meter_unit_check",
+      "type": "c",
+      "table": "asset_categories",
+      "definition": "CHECK (((default_meter_unit IS NULL) OR (default_meter_unit = ANY (ARRAY['HOUR'::text, 'KM'::text]))))"
+    },
+    {
+      "name": "asset_categories_pkey",
+      "type": "p",
+      "table": "asset_categories",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "asset_categories_code_key",
+      "type": "u",
+      "table": "asset_categories",
+      "definition": "UNIQUE (code)"
+    },
+    {
+      "name": "assets_category_id_fkey",
+      "type": "f",
+      "table": "assets",
+      "definition": "FOREIGN KEY (category_id) REFERENCES asset_categories(id)"
+    },
+    {
+      "name": "routes_pkey",
+      "type": "p",
+      "table": "routes",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "routes_organization_id_code_key",
+      "type": "u",
+      "table": "routes",
+      "definition": "UNIQUE (organization_id, code)"
+    },
+    {
+      "name": "routes_organization_id_fkey",
+      "type": "f",
+      "table": "routes",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "work_types_pkey",
+      "type": "p",
+      "table": "work_types",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "work_types_organization_id_code_key",
+      "type": "u",
+      "table": "work_types",
+      "definition": "UNIQUE (organization_id, code)"
+    },
+    {
+      "name": "work_types_organization_id_fkey",
+      "type": "f",
+      "table": "work_types",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "trip_events_event_type_check",
+      "type": "c",
+      "table": "trip_events",
+      "definition": "CHECK ((event_type = ANY (ARRAY['START'::text, 'PAUSE'::text, 'RESUME'::text, 'COMPLETE'::text, 'CANCEL'::text])))"
+    },
+    {
+      "name": "trip_events_pkey",
+      "type": "p",
+      "table": "trip_events",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "trip_events_organization_id_fkey",
+      "type": "f",
+      "table": "trip_events",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "trip_events_trip_id_fkey",
+      "type": "f",
+      "table": "trip_events",
+      "definition": "FOREIGN KEY (trip_id) REFERENCES transport_trips(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "trip_events_profile_id_fkey",
+      "type": "f",
+      "table": "trip_events",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id)"
+    },
+    {
+      "name": "operating_context_pkey",
+      "type": "p",
+      "table": "operating_context",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "operating_context_organization_id_profile_id_key",
+      "type": "u",
+      "table": "operating_context",
+      "definition": "UNIQUE (organization_id, profile_id)"
+    },
+    {
+      "name": "operating_context_organization_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "operating_context_profile_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "operating_context_current_asset_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (current_asset_id) REFERENCES assets(id)"
+    },
+    {
+      "name": "operating_context_current_route_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (current_route_id) REFERENCES routes(id)"
+    },
+    {
+      "name": "operating_context_current_trip_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (current_trip_id) REFERENCES transport_trips(id)"
+    },
+    {
+      "name": "operating_context_current_work_type_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (current_work_type_id) REFERENCES work_types(id)"
+    },
+    {
+      "name": "operating_context_current_shift_id_fkey",
+      "type": "f",
+      "table": "operating_context",
+      "definition": "FOREIGN KEY (current_shift_id) REFERENCES operation_sessions(id)"
+    },
+    {
+      "name": "transport_trips_route_id_fkey",
+      "type": "f",
+      "table": "transport_trips",
+      "definition": "FOREIGN KEY (route_id) REFERENCES routes(id)"
+    },
+    {
+      "name": "operation_sessions_work_type_id_fkey",
+      "type": "f",
+      "table": "operation_sessions",
+      "definition": "FOREIGN KEY (work_type_id) REFERENCES work_types(id)"
+    },
+    {
+      "name": "sheet_sync_tokens_pkey",
+      "type": "p",
+      "table": "sheet_sync_tokens",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "sheet_sync_tokens_name_key",
+      "type": "u",
+      "table": "sheet_sync_tokens",
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "name": "sheet_sync_tokens_token_hash_key",
+      "type": "u",
+      "table": "sheet_sync_tokens",
+      "definition": "UNIQUE (token_hash)"
+    },
+    {
+      "name": "fuel_logs_quantity_positive",
+      "type": "c",
+      "table": "fuel_logs",
+      "definition": "CHECK ((quantity_liters > (0)::numeric))"
+    },
+    {
+      "name": "maintenance_logs_simple_status",
+      "type": "c",
+      "table": "maintenance_logs",
+      "definition": "CHECK ((status = ANY (ARRAY['REPORTED'::text, 'COMPLETED'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "name": "operation_sessions_meter_order",
+      "type": "c",
+      "table": "operation_sessions",
+      "definition": "CHECK (((end_meter IS NULL) OR (start_meter IS NULL) OR (end_meter >= start_meter)))"
+    },
+    {
+      "name": "operation_sessions_start_meter_positive",
+      "type": "c",
+      "table": "operation_sessions",
+      "definition": "CHECK (((start_meter IS NULL) OR (start_meter > (0)::numeric)))"
+    }
+  ],
+  "indexes": [
+    {
+      "indexdef": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)",
+      "indexname": "profiles_pkey",
+      "tablename": "profiles",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX profiles_auth_user_id_key ON public.profiles USING btree (auth_user_id)",
+      "indexname": "profiles_auth_user_id_key",
+      "tablename": "profiles",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX organization_memberships_pkey ON public.organization_memberships USING btree (id)",
+      "indexname": "organization_memberships_pkey",
+      "tablename": "organization_memberships",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX organization_memberships_organization_id_profile_id_key ON public.organization_memberships USING btree (organization_id, profile_id)",
+      "indexname": "organization_memberships_organization_id_profile_id_key",
+      "tablename": "organization_memberships",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_memberships_org ON public.organization_memberships USING btree (organization_id)",
+      "indexname": "idx_memberships_org",
+      "tablename": "organization_memberships",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_memberships_profile ON public.organization_memberships USING btree (profile_id)",
+      "indexname": "idx_memberships_profile",
+      "tablename": "organization_memberships",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX organizations_pkey ON public.organizations USING btree (id)",
+      "indexname": "organizations_pkey",
+      "tablename": "organizations",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX organizations_code_key ON public.organizations USING btree (code)",
+      "indexname": "organizations_code_key",
+      "tablename": "organizations",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX modules_pkey ON public.modules USING btree (id)",
+      "indexname": "modules_pkey",
+      "tablename": "modules",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX modules_code_key ON public.modules USING btree (code)",
+      "indexname": "modules_code_key",
+      "tablename": "modules",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX module_access_pkey ON public.module_access USING btree (id)",
+      "indexname": "module_access_pkey",
+      "tablename": "module_access",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX module_access_membership_id_module_id_key ON public.module_access USING btree (membership_id, module_id)",
+      "indexname": "module_access_membership_id_module_id_key",
+      "tablename": "module_access",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sites_pkey ON public.sites USING btree (id)",
+      "indexname": "sites_pkey",
+      "tablename": "sites",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sites_organization_id_code_key ON public.sites USING btree (organization_id, code)",
+      "indexname": "sites_organization_id_code_key",
+      "tablename": "sites",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX assets_pkey ON public.assets USING btree (id)",
+      "indexname": "assets_pkey",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX assets_organization_id_code_key ON public.assets USING btree (organization_id, code)",
+      "indexname": "assets_organization_id_code_key",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_assets_org_type ON public.assets USING btree (organization_id, asset_type)",
+      "indexname": "idx_assets_org_type",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_assets_category_id ON public.assets USING btree (category_id)",
+      "indexname": "idx_assets_category_id",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_assets_org_plate_normalized ON public.assets USING btree (organization_id, upper(regexp_replace(COALESCE(plate_number, ''::text), '[^0-9A-Za-z]'::text, ''::text, 'g'::text))) WHERE ((plate_number IS NOT NULL) AND (btrim(plate_number) <> ''::text))",
+      "indexname": "uq_assets_org_plate_normalized",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_assets_org_code ON public.assets USING btree (organization_id, code)",
+      "indexname": "uq_assets_org_code",
+      "tablename": "assets",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX operation_sessions_pkey ON public.operation_sessions USING btree (id)",
+      "indexname": "operation_sessions_pkey",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_operation_sessions_asset_date ON public.operation_sessions USING btree (asset_id, work_date DESC)",
+      "indexname": "idx_operation_sessions_asset_date",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_operation_sessions_org_date ON public.operation_sessions USING btree (organization_id, work_date DESC)",
+      "indexname": "idx_operation_sessions_org_date",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_operation_sessions_org_client_tx ON public.operation_sessions USING btree (organization_id, client_transaction_id) WHERE (client_transaction_id IS NOT NULL)",
+      "indexname": "uq_operation_sessions_org_client_tx",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_operation_sessions_operator_status ON public.operation_sessions USING btree (operator_profile_id, status)",
+      "indexname": "idx_operation_sessions_operator_status",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX ux_operation_sessions_one_open_per_asset ON public.operation_sessions USING btree (asset_id) WHERE (status = 'OPEN'::text)",
+      "indexname": "ux_operation_sessions_one_open_per_asset",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_operation_sessions_active_operator ON public.operation_sessions USING btree (organization_id, operator_profile_id, status)",
+      "indexname": "idx_operation_sessions_active_operator",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_operation_sessions_active_asset ON public.operation_sessions USING btree (organization_id, asset_id, status)",
+      "indexname": "idx_operation_sessions_active_asset",
+      "tablename": "operation_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX attendance_logs_pkey ON public.attendance_logs USING btree (id)",
+      "indexname": "attendance_logs_pkey",
+      "tablename": "attendance_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_attendance_profile_time ON public.attendance_logs USING btree (profile_id, event_at DESC)",
+      "indexname": "idx_attendance_profile_time",
+      "tablename": "attendance_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sync_events_pkey ON public.sync_events USING btree (id)",
+      "indexname": "sync_events_pkey",
+      "tablename": "sync_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sync_events_device_id_client_event_id_key ON public.sync_events USING btree (device_id, client_event_id)",
+      "indexname": "sync_events_device_id_client_event_id_key",
+      "tablename": "sync_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_sync_events_device ON public.sync_events USING btree (device_id, server_received_at DESC)",
+      "indexname": "idx_sync_events_device",
+      "tablename": "sync_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_sync_events_org_client_event ON public.sync_events USING btree (organization_id, client_event_id) WHERE (client_event_id IS NOT NULL)",
+      "indexname": "uq_sync_events_org_client_event",
+      "tablename": "sync_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX weighbridge_logs_pkey ON public.weighbridge_logs USING btree (id)",
+      "indexname": "weighbridge_logs_pkey",
+      "tablename": "weighbridge_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_weighbridge_plate_time ON public.weighbridge_logs USING btree (plate_number, weighed_at DESC)",
+      "indexname": "idx_weighbridge_plate_time",
+      "tablename": "weighbridge_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX attachments_pkey ON public.attachments USING btree (id)",
+      "indexname": "attachments_pkey",
+      "tablename": "attachments",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_attachments_entity ON public.attachments USING btree (entity_type, entity_id)",
+      "indexname": "idx_attachments_entity",
+      "tablename": "attachments",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX attachments_client_file_id_uidx ON public.attachments USING btree (client_file_id) WHERE (client_file_id IS NOT NULL)",
+      "indexname": "attachments_client_file_id_uidx",
+      "tablename": "attachments",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX attachments_entity_idx ON public.attachments USING btree (entity_type, entity_id, created_at DESC)",
+      "indexname": "attachments_entity_idx",
+      "tablename": "attachments",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX attachments_drive_file_id_idx ON public.attachments USING btree (drive_file_id) WHERE (drive_file_id IS NOT NULL)",
+      "indexname": "attachments_drive_file_id_idx",
+      "tablename": "attachments",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX app_accounts_pkey ON public.app_accounts USING btree (id)",
+      "indexname": "app_accounts_pkey",
+      "tablename": "app_accounts",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX app_accounts_profile_id_key ON public.app_accounts USING btree (profile_id)",
+      "indexname": "app_accounts_profile_id_key",
+      "tablename": "app_accounts",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX app_accounts_phone_key ON public.app_accounts USING btree (phone)",
+      "indexname": "app_accounts_phone_key",
+      "tablename": "app_accounts",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX app_sessions_pkey ON public.app_sessions USING btree (id)",
+      "indexname": "app_sessions_pkey",
+      "tablename": "app_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX app_sessions_token_hash_key ON public.app_sessions USING btree (token_hash)",
+      "indexname": "app_sessions_token_hash_key",
+      "tablename": "app_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_app_sessions_account ON public.app_sessions USING btree (account_id)",
+      "indexname": "idx_app_sessions_account",
+      "tablename": "app_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_app_sessions_expiry ON public.app_sessions USING btree (expires_at)",
+      "indexname": "idx_app_sessions_expiry",
+      "tablename": "app_sessions",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX routes_pkey ON public.routes USING btree (id)",
+      "indexname": "routes_pkey",
+      "tablename": "routes",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX routes_organization_id_code_key ON public.routes USING btree (organization_id, code)",
+      "indexname": "routes_organization_id_code_key",
+      "tablename": "routes",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_routes_org_active ON public.routes USING btree (organization_id, is_active)",
+      "indexname": "idx_routes_org_active",
+      "tablename": "routes",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX maintenance_logs_pkey ON public.maintenance_logs USING btree (id)",
+      "indexname": "maintenance_logs_pkey",
+      "tablename": "maintenance_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_maintenance_asset_time ON public.maintenance_logs USING btree (asset_id, reported_at DESC)",
+      "indexname": "idx_maintenance_asset_time",
+      "tablename": "maintenance_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_maintenance_logs_org_client_tx ON public.maintenance_logs USING btree (organization_id, client_transaction_id) WHERE (client_transaction_id IS NOT NULL)",
+      "indexname": "uq_maintenance_logs_org_client_tx",
+      "tablename": "maintenance_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX work_types_pkey ON public.work_types USING btree (id)",
+      "indexname": "work_types_pkey",
+      "tablename": "work_types",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX work_types_organization_id_code_key ON public.work_types USING btree (organization_id, code)",
+      "indexname": "work_types_organization_id_code_key",
+      "tablename": "work_types",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_work_types_org_active ON public.work_types USING btree (organization_id, is_active)",
+      "indexname": "idx_work_types_org_active",
+      "tablename": "work_types",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX trip_events_pkey ON public.trip_events USING btree (id)",
+      "indexname": "trip_events_pkey",
+      "tablename": "trip_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_trip_events_org_client_tx ON public.trip_events USING btree (organization_id, client_transaction_id) WHERE (client_transaction_id IS NOT NULL)",
+      "indexname": "uq_trip_events_org_client_tx",
+      "tablename": "trip_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_trip_events_trip_time ON public.trip_events USING btree (trip_id, event_at DESC)",
+      "indexname": "idx_trip_events_trip_time",
+      "tablename": "trip_events",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX operating_context_pkey ON public.operating_context USING btree (id)",
+      "indexname": "operating_context_pkey",
+      "tablename": "operating_context",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX operating_context_organization_id_profile_id_key ON public.operating_context USING btree (organization_id, profile_id)",
+      "indexname": "operating_context_organization_id_profile_id_key",
+      "tablename": "operating_context",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX transport_trips_pkey ON public.transport_trips USING btree (id)",
+      "indexname": "transport_trips_pkey",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_transport_vehicle_date ON public.transport_trips USING btree (vehicle_id, trip_date DESC)",
+      "indexname": "idx_transport_vehicle_date",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_transport_trips_org_client_tx ON public.transport_trips USING btree (organization_id, client_transaction_id) WHERE (client_transaction_id IS NOT NULL)",
+      "indexname": "uq_transport_trips_org_client_tx",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_transport_trips_driver_status ON public.transport_trips USING btree (driver_profile_id, status)",
+      "indexname": "idx_transport_trips_driver_status",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX ux_transport_trips_one_active_per_vehicle ON public.transport_trips USING btree (vehicle_id) WHERE (status = 'IN_PROGRESS'::text)",
+      "indexname": "ux_transport_trips_one_active_per_vehicle",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_transport_trips_active_driver ON public.transport_trips USING btree (organization_id, driver_profile_id, status)",
+      "indexname": "idx_transport_trips_active_driver",
+      "tablename": "transport_trips",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX asset_categories_pkey ON public.asset_categories USING btree (id)",
+      "indexname": "asset_categories_pkey",
+      "tablename": "asset_categories",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX asset_categories_code_key ON public.asset_categories USING btree (code)",
+      "indexname": "asset_categories_code_key",
+      "tablename": "asset_categories",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sheet_sync_tokens_pkey ON public.sheet_sync_tokens USING btree (id)",
+      "indexname": "sheet_sync_tokens_pkey",
+      "tablename": "sheet_sync_tokens",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sheet_sync_tokens_name_key ON public.sheet_sync_tokens USING btree (name)",
+      "indexname": "sheet_sync_tokens_name_key",
+      "tablename": "sheet_sync_tokens",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX sheet_sync_tokens_token_hash_key ON public.sheet_sync_tokens USING btree (token_hash)",
+      "indexname": "sheet_sync_tokens_token_hash_key",
+      "tablename": "sheet_sync_tokens",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX fuel_logs_pkey ON public.fuel_logs USING btree (id)",
+      "indexname": "fuel_logs_pkey",
+      "tablename": "fuel_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX idx_fuel_logs_asset_time ON public.fuel_logs USING btree (asset_id, fueled_at DESC)",
+      "indexname": "idx_fuel_logs_asset_time",
+      "tablename": "fuel_logs",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_fuel_logs_org_client_tx ON public.fuel_logs USING btree (organization_id, client_transaction_id) WHERE (client_transaction_id IS NOT NULL)",
+      "indexname": "uq_fuel_logs_org_client_tx",
+      "tablename": "fuel_logs",
+      "schemaname": "public",
+      "tablespace": null
+    }
+  ],
+  "triggers": [
+    {
+      "table": "organizations",
+      "definition": "CREATE TRIGGER trg_organizations_updated BEFORE UPDATE ON public.organizations FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "sites",
+      "definition": "CREATE TRIGGER trg_sites_updated BEFORE UPDATE ON public.sites FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "profiles",
+      "definition": "CREATE TRIGGER trg_profiles_updated BEFORE UPDATE ON public.profiles FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "assets",
+      "definition": "CREATE TRIGGER trg_assets_updated BEFORE UPDATE ON public.assets FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "operation_sessions",
+      "definition": "CREATE TRIGGER trg_operation_sessions_updated BEFORE UPDATE ON public.operation_sessions FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "fuel_logs",
+      "definition": "CREATE TRIGGER trg_fuel_logs_updated BEFORE UPDATE ON public.fuel_logs FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "maintenance_logs",
+      "definition": "CREATE TRIGGER trg_maintenance_logs_updated BEFORE UPDATE ON public.maintenance_logs FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "transport_trips",
+      "definition": "CREATE TRIGGER trg_transport_trips_updated BEFORE UPDATE ON public.transport_trips FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "weighbridge_logs",
+      "definition": "CREATE TRIGGER trg_weighbridge_logs_updated BEFORE UPDATE ON public.weighbridge_logs FOR EACH ROW EXECUTE FUNCTION private.set_updated_at()"
+    },
+    {
+      "table": "assets",
+      "definition": "CREATE TRIGGER trg_prepare_asset_identity BEFORE INSERT OR UPDATE OF plate_number, code, name, asset_type ON public.assets FOR EACH ROW EXECUTE FUNCTION private.prepare_asset_identity()"
+    },
+    {
+      "table": "operation_sessions",
+      "definition": "CREATE TRIGGER trg_operation_sessions_active_asset BEFORE INSERT ON public.operation_sessions FOR EACH ROW EXECUTE FUNCTION ensure_active_asset_for_operation()"
+    },
+    {
+      "table": "transport_trips",
+      "definition": "CREATE TRIGGER trg_transport_trips_active_asset BEFORE INSERT ON public.transport_trips FOR EACH ROW EXECUTE FUNCTION ensure_active_asset_for_operation()"
+    },
+    {
+      "table": "fuel_logs",
+      "definition": "CREATE TRIGGER trg_fuel_logs_active_asset BEFORE INSERT ON public.fuel_logs FOR EACH ROW EXECUTE FUNCTION ensure_active_asset_for_operation()"
+    },
+    {
+      "table": "maintenance_logs",
+      "definition": "CREATE TRIGGER trg_maintenance_logs_active_asset BEFORE INSERT ON public.maintenance_logs FOR EACH ROW EXECUTE FUNCTION ensure_active_asset_for_operation()"
+    }
+  ],
+  "functions": [
+    {
+      "name": "verify_app_password",
+      "definition": "CREATE OR REPLACE FUNCTION public.verify_app_password(p_phone text, p_password text)\n RETURNS boolean\n LANGUAGE sql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  select exists (\n    select 1\n    from public.app_accounts a\n    where a.phone = p_phone\n      and a.is_active = true\n      and a.password_hash = extensions.crypt(p_password, a.password_hash)\n  );\n$function$\n"
+    },
+    {
+      "name": "hash_app_password",
+      "definition": "CREATE OR REPLACE FUNCTION public.hash_app_password(p_password text)\n RETURNS text\n LANGUAGE sql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  select extensions.crypt(p_password, extensions.gen_salt('bf'));\n$function$\n"
+    },
+    {
+      "name": "ensure_active_asset_for_operation",
+      "definition": "CREATE OR REPLACE FUNCTION public.ensure_active_asset_for_operation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\ndeclare\n  v_asset_id uuid;\nbegin\n  if tg_table_name = 'transport_trips' then\n    v_asset_id := new.vehicle_id;\n  else\n    v_asset_id := new.asset_id;\n  end if;\n\n  if v_asset_id is null or not exists (\n    select 1 from public.assets a\n    where a.id = v_asset_id and a.status = 'ACTIVE'\n  ) then\n    raise exception 'ASSET_NOT_ACTIVE';\n  end if;\n\n  return new;\nend;\n$function$\n"
+    }
+  ],
+  "privateFunctions": [
+    {
+      "proname": "set_updated_at",
+      "definition": "CREATE OR REPLACE FUNCTION private.set_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$\nbegin\n  new.updated_at = now();\n  return new;\nend;\n$function$\n"
+    },
+    {
+      "proname": "prepare_asset_identity",
+      "definition": "CREATE OR REPLACE FUNCTION private.prepare_asset_identity()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$\ndeclare\n  normalized_plate text;\nbegin\n  if new.plate_number is not null then\n    new.plate_number := upper(btrim(new.plate_number));\n  end if;\n\n  if coalesce(new.asset_type, '') in ('TRUCK','CAR','OTHER') then\n    if new.plate_number is null or btrim(new.plate_number) = '' then\n      raise exception 'Biển số là thông tin bắt buộc đối với xe';\n    end if;\n\n    normalized_plate := upper(regexp_replace(new.plate_number, '[^0-9A-Za-z]', '', 'g'));\n\n    if new.code is null or btrim(new.code) = '' then\n      new.code := 'XE-' || normalized_plate;\n    end if;\n\n    if new.name is null or btrim(new.name) = '' then\n      new.name := 'Xe ' || new.plate_number;\n    end if;\n  else\n    if new.code is null or btrim(new.code) = '' then\n      new.code := 'MAY-' || upper(substr(replace(gen_random_uuid()::text, '-', ''), 1, 6));\n    end if;\n    if new.name is null or btrim(new.name) = '' then\n      new.name := new.code;\n    end if;\n  end if;\n\n  return new;\nend;\n$function$\n"
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "UPDATE",
+      "qual": "(auth_user_id = ( SELECT auth.uid() AS uid))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "profiles",
+      "permissive": "PERMISSIVE",
+      "policyname": "profiles_self_update",
+      "schemaname": "public",
+      "with_check": "(auth_user_id = ( SELECT auth.uid() AS uid))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(auth_user_id = ( SELECT auth.uid() AS uid))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "profiles",
+      "permissive": "PERMISSIVE",
+      "policyname": "profiles_self_select",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(profile_id IN ( SELECT profiles.id\n   FROM profiles\n  WHERE (profiles.auth_user_id = ( SELECT auth.uid() AS uid))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "organization_memberships",
+      "permissive": "PERMISSIVE",
+      "policyname": "memberships_self_select",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = organizations.id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "organizations",
+      "permissive": "PERMISSIVE",
+      "policyname": "organizations_member_select",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(is_active = true)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "modules",
+      "permissive": "PERMISSIVE",
+      "policyname": "modules_authenticated_select",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(membership_id IN ( SELECT m.id\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((p.auth_user_id = ( SELECT auth.uid() AS uid)) AND (m.is_active = true))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "module_access",
+      "permissive": "PERMISSIVE",
+      "policyname": "module_access_self_select",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = sites.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "sites",
+      "permissive": "PERMISSIVE",
+      "policyname": "sites_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = sites.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = assets.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "assets",
+      "permissive": "PERMISSIVE",
+      "policyname": "assets_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = assets.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = operation_sessions.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "operation_sessions",
+      "permissive": "PERMISSIVE",
+      "policyname": "operation_sessions_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = operation_sessions.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = attendance_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "attendance_logs",
+      "permissive": "PERMISSIVE",
+      "policyname": "attendance_logs_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = attendance_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = sync_events.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "sync_events",
+      "permissive": "PERMISSIVE",
+      "policyname": "sync_events_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = sync_events.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = weighbridge_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "weighbridge_logs",
+      "permissive": "PERMISSIVE",
+      "policyname": "weighbridge_logs_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = weighbridge_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = attachments.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "attachments",
+      "permissive": "PERMISSIVE",
+      "policyname": "attachments_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = attachments.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = maintenance_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "maintenance_logs",
+      "permissive": "PERMISSIVE",
+      "policyname": "maintenance_logs_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = maintenance_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = transport_trips.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "transport_trips",
+      "permissive": "PERMISSIVE",
+      "policyname": "transport_trips_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = transport_trips.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = fuel_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fuel_logs",
+      "permissive": "PERMISSIVE",
+      "policyname": "fuel_logs_member_all",
+      "schemaname": "public",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM (organization_memberships m\n     JOIN profiles p ON ((p.id = m.profile_id)))\n  WHERE ((m.organization_id = fuel_logs.organization_id) AND (m.is_active = true) AND (p.auth_user_id = ( SELECT auth.uid() AS uid)))))"
+    }
+  ]
+}

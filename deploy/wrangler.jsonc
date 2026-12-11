@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nhatky-locphat",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": false,
+  "preview_urls": false,
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+  "build": { "command": "node build.mjs" },
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "routes": [{ "pattern": "nhatky.locphat.my", "custom_domain": true }],
+  "vars": { "ENVIRONMENT": "production", "IMPORT_TOKEN_SHA256": "c666b66242dbf89467ddb216e20e50af2d068b3376a00a8336b9e937b55696a9" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "nhatky-locphat-d1", "database_id": "d511bc05-9674-4c81-92de-ea59b18f56dd", "migrations_dir": "schema" }
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "nhatky-locphat-media" }],
+  "observability": { "enabled": true }
+}

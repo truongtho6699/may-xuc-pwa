@@ -1,0 +1,11 @@
+{
+  "name": "nhatky-locphat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && wrangler deploy"
+  },
+  "dependencies": { "bcryptjs": "3.0.3" },
+  "devDependencies": { "wrangler": "^4" }
+}
