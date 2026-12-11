@@ -3,7 +3,7 @@
   "name": "nhatky-locphat",
   "main": "src/index.mjs",
   "compatibility_date": "2026-12-02",
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false,
   "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
   "build": { "command": "node build.mjs" },
